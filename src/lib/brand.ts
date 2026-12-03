@@ -81,7 +81,7 @@ export const brand = {
   licensedInsuredAttested: true as boolean,
   certifications: [] as string[],
   trustBadges: ["Licensed & Insured", "Locally Owned & Operated"] as string[],
-  jobPhotos: [] as string[],
+  jobPhotos: ["https://nyscciinkhlutvqkgyvq.supabase.co/storage/v1/object/public/branding/CO-1789143868981/job-photos/posted/gbp-AF1QipMsqeWVxx-hYRgP9WBzsB2vC00yoXHggSLFQ0hT.jpg", "https://nyscciinkhlutvqkgyvq.supabase.co/storage/v1/object/public/branding/CO-1789143868981/job-photos/posted/r1795456028_1793377607071-813112f5.jpg", "https://nyscciinkhlutvqkgyvq.supabase.co/storage/v1/object/public/branding/CO-1789143868981/job-photos/posted/r1795042660_1793377587070-4333dbb3.jpg", "https://nyscciinkhlutvqkgyvq.supabase.co/storage/v1/object/public/branding/CO-1789143868981/job-photos/posted/r1794259553_1793377549310-bbbd734e.jpg", "https://nyscciinkhlutvqkgyvq.supabase.co/storage/v1/object/public/branding/CO-1789143868981/job-photos/posted/r1791832340_gbp-AF1QipOS3fjd6wyEQM5liKs96AMjKNMvrrawT7FUUdIA.jpg", "https://nyscciinkhlutvqkgyvq.supabase.co/storage/v1/object/public/branding/CO-1789143868981/job-photos/posted/r1793051233_gbp-AF1QipPUI8HRPjawYd8U9Yfs2FPN4iGUZsLyi02iK6ly.jpg"] as string[],
   sameAsUrls: ["https://www.facebook.com/floodsolutions", "https://maps.google.com/maps?cid=13709697340612237013", "https://www.yelp.com/biz/michigan-fire-and-flood-clinton-township", "https://www.bing.com/maps?ss=ypid.YN609FC1D4654981F4", "https://homeguide.com/mi/sterling-heights/water-damage-restoration/flood-and-fire-solutions-IkQQlJFBK"] as string[],
   // GBP rating fields — synced from the live Google Business Profile by
   // scripts/sync_brand_reviews.py; never hand-edited (real ratings only).
