@@ -15,3 +15,6 @@ src/components/ui/GbpCityProof.astro
 src/components/ui/ReviewsSection.astro
 src/components/ui/TrustStrip.astro
 src/layouts/BaseLayout.astro
+# Form handler fork ('Free Consultation' wording): the starter's functions/ refresh skips it;
+# port starter form changes by hand (tests/test_estimate_notify_status.py guards the contract)
+functions/api/estimate.ts
