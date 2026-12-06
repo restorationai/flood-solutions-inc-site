@@ -1,7 +1,7 @@
 ---
 archetype: "contact"
 title: "Contact Flood and Fire Solutions | Restoration in Macomb"
-h1: "Contact Flood and Fire Solutions"
+h1: "Contact Flood and Fire Solutions - 24/7 Emergency Water & Fire Damage Restoration, Sewage Cleanup"
 meta_description: "Call (586) 580-0197 for restoration services in Macomb and surrounding areas. Free consultations and inspections. Direct insurance billing."
 primary_keyword: "flood solutions inc contact"
 secondary_keywords: ["restoration company contact"]
