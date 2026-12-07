@@ -73,7 +73,7 @@ export const brand = {
   imagesBase: "https://images.floodsolutionsinc.com",
   googleMapsApiKey: "",
   // Analytics — set post-scaffold (scripts/analytics_set.py / create_ga4.py); no-op if empty
-  ga4MeasurementId: "",
+  ga4MeasurementId: "G-56Z2GHZYLK",
   clarityProjectId: "zlbiztt91n",
   logoUrl: "/images/logo.png",
   licenseNumbers: [] as string[],
