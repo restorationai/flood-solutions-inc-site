@@ -76,7 +76,7 @@ export const brand = {
   ga4MeasurementId: "G-56Z2GHZYLK",
   clarityProjectId: "zlbiztt91n",
   logoUrl: "/images/logo.png",
-  licenseNumbers: [] as string[],
+  licenseNumbers: ["R270551"] as string[],
   licenseAuthority: "",
   // State license-verification page — the footer links the license number here.
   licenseLookupUrl: "",
@@ -84,10 +84,12 @@ export const brand = {
   // Operator-confirmed "licensed & insured" attestation from plan-input.json —
   // lets the TrustStrip show the badge before a license number is on file.
   licensedInsuredAttested: true as boolean,
-  certifications: [] as string[],
+  certifications: ["IICRC Certified Firm", "IICRC WRT (Water)", "IICRC AMRT (Mold)", "EPA Lead-Safe Certified Firm", "IICRC FSRT (Fire & Smoke)", "IICRC ASD (Structural Drying)"] as string[],
   trustBadges: ["Licensed & Insured", "Locally Owned & Operated"] as string[],
   jobPhotos: ["https://nyscciinkhlutvqkgyvq.supabase.co/storage/v1/object/public/branding/CO-1789143868981/site-gallery/411146c64eff14e81ac7.jpg", "https://nyscciinkhlutvqkgyvq.supabase.co/storage/v1/object/public/branding/CO-1789143868981/site-gallery/411451c066f8f3b53c61.jpg", "https://nyscciinkhlutvqkgyvq.supabase.co/storage/v1/object/public/branding/CO-1789143868981/site-gallery/f90fca36ed59c32dc5fe.jpg"] as string[],
   sameAsUrls: ["https://www.facebook.com/floodsolutions", "https://maps.google.com/maps?cid=13709697340612237013", "https://www.yelp.com/biz/michigan-fire-and-flood-clinton-township", "https://www.bing.com/maps?ss=ypid.YN609FC1D4654981F4", "https://homeguide.com/mi/sterling-heights/water-damage-restoration/flood-and-fire-solutions-IkQQlJFBK"] as string[],
+  credentials: [{"name": "Contractor License", "kind": "license", "number": "R270551", "state": "MI", "holder": "company"}, {"name": "IICRC Certified Firm", "kind": "certification", "number": "93409", "authority": "IICRC", "holder": "company"}, {"name": "EPA Lead-Safe Certified Firm", "kind": "certification", "number": "NAT-68704-3", "authority": "EPA", "holder": "company"}, {"name": "IICRC WRT (Water)", "kind": "certification", "authority": "IICRC", "holder": "technicians", "course": "WRT"}, {"name": "IICRC AMRT (Mold)", "kind": "certification", "authority": "IICRC", "holder": "technicians", "course": "AMRT"}, {"name": "IICRC FSRT (Fire & Smoke)", "kind": "certification", "authority": "IICRC", "holder": "technicians", "course": "FSRT"}, {"name": "IICRC ASD (Structural Drying)", "kind": "certification", "authority": "IICRC", "holder": "technicians", "course": "ASD"}] as { name: string; kind: string; number?: string; authority?: string; url?: string; since?: string; state?: string; holder?: string; course?: string }[],
+  credentialsLine: [{"text": "Licensed in MI (#R270551)"}, {"text": "IICRC-certified technicians (WRT, AMRT, FSRT, ASD)"}, {"text": "IICRC Certified Firm (#93409)"}, {"text": "EPA Lead-Safe Certified Firm (#NAT-68704-3)"}] as { text: string; url?: string }[],
   // GBP rating fields — synced from the live Google Business Profile by
   // scripts/sync_brand_reviews.py; never hand-edited (real ratings only).
   gbpRatingValue: "4.5",
