@@ -1,6 +1,6 @@
 {
  "/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-15",
   "published": "2026-09-11"
  },
  "/about/": {
@@ -423,9 +423,133 @@
   "modified": "2026-12-06",
   "published": "2026-09-25"
  },
+ "/service-areas/detroit-mi/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/detroit-mi/burst-pipe-repair/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/detroit-mi/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/detroit-mi/environmental-consultants/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/detroit-mi/fire-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/detroit-mi/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/detroit-mi/sewage-cleanup/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/detroit-mi/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/detroit-mi/water-leak-detection/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/eastpointe-mi/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/eastpointe-mi/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/farmington-hills-mi/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/farmington-hills-mi/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/farmington-hills-mi/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/livonia-mi/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/livonia-mi/environmental-consultants/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/livonia-mi/fire-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/livonia-mi/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/livonia-mi/sewage-cleanup/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/livonia-mi/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/macomb-mi/": {
   "modified": "2026-12-06",
   "published": "2026-10-02"
+ },
+ "/service-areas/madison-heights-mi/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/madison-heights-mi/environmental-consultants/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/madison-heights-mi/fire-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/madison-heights-mi/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/madison-heights-mi/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/new-baltimore-mi/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/new-baltimore-mi/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/new-baltimore-mi/storm-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/new-baltimore-mi/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/novi-mi/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/novi-mi/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/rochester-hills-mi/": {
   "modified": "2026-12-06",
@@ -510,6 +634,30 @@
  "/service-areas/rochester-hills-mi/water-leak-detection/": {
   "modified": "2026-12-06",
   "published": "2026-09-25"
+ },
+ "/service-areas/romulus-mi/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/romulus-mi/environmental-consultants/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/romulus-mi/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/romulus-mi/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/roseville-mi/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/roseville-mi/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/shelby-township-mi/": {
   "modified": "2026-12-06",
@@ -598,6 +746,22 @@
  "/service-areas/shelby-township-mi/water-leak-detection/": {
   "modified": "2026-12-06",
   "published": "2026-09-25"
+ },
+ "/service-areas/st-clair-shores-mi/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/st-clair-shores-mi/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/st-clair-shores-mi/storm-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/st-clair-shores-mi/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/sterling-heights-mi/": {
   "modified": "2026-12-06",
@@ -952,7 +1116,7 @@
   "published": "2026-09-11"
  },
  "/services/basement-flooding-cleanup/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-14",
   "published": "2026-09-25"
  },
  "/services/burst-pipe-repair/": {
@@ -976,7 +1140,7 @@
   "published": "2026-09-29"
  },
  "/services/emergency-water-removal/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-14",
   "published": "2026-09-25"
  },
  "/services/environmental-consultants/": {
