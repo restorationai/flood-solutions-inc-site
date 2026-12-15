@@ -423,6 +423,22 @@
   "modified": "2026-12-06",
   "published": "2026-09-25"
  },
+ "/service-areas/dearborn-mi/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/dearborn-mi/environmental-consultants/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/dearborn-mi/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/dearborn-mi/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/detroit-mi/": {
   "modified": "2026-12-15",
   "published": "2026-12-15"
@@ -747,6 +763,26 @@
   "modified": "2026-12-06",
   "published": "2026-09-25"
  },
+ "/service-areas/southfield-mi/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/southfield-mi/content-recovery/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/southfield-mi/fire-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/southfield-mi/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/southfield-mi/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/st-clair-shores-mi/": {
   "modified": "2026-12-15",
   "published": "2026-12-15"
@@ -850,6 +886,14 @@
  "/service-areas/sterling-heights-mi/water-leak-detection/": {
   "modified": "2026-12-06",
   "published": "2026-09-25"
+ },
+ "/service-areas/taylor-mi/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/taylor-mi/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/troy-mi/": {
   "modified": "2026-12-06",
@@ -1110,6 +1154,18 @@
  "/service-areas/warren-mi/water-leak-detection/": {
   "modified": "2026-12-06",
   "published": "2026-09-25"
+ },
+ "/service-areas/westland-mi/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/westland-mi/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/westland-mi/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/services/": {
   "modified": "2026-12-06",
