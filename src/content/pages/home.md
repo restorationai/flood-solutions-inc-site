@@ -19,9 +19,9 @@ When water backs up through a basement drain, smoke works its way into drywall, 
 
 ## Services we handle
 
-**Water damage restoration**, Whether it's a burst pipe in January or a sump pump that gave out during a heavy rain, standing water and hidden moisture need to be addressed before secondary damage sets in. We locate saturated materials that look dry at the surface and dry the structure down to safe levels.
+**[Water damage restoration](/services/water-damage-restoration/)**, Whether it's a burst pipe in January or a sump pump that gave out during a heavy rain, standing water and hidden moisture need to be addressed before secondary damage sets in. We locate saturated materials that look dry at the surface and dry the structure down to safe levels.
 
-**Fire and smoke damage restoration**, Smoke residue travels far beyond the room where a fire starts, embedding in porous surfaces and leaving odors that linger for months if not treated correctly. We handle soot removal, odor neutralization, and the cleaning of affected contents and structural materials.
+**[Fire damage restoration](/services/fire-damage-restoration/) and smoke cleanup**, Smoke residue travels far beyond the room where a fire starts, embedding in porous surfaces and leaving odors that linger for months if not treated correctly. We handle soot removal, odor neutralization, and the cleaning of affected contents and structural materials.
 
 **Mold remediation**, Michigan's humidity and the region's older housing stock create conditions where mold can colonize within days of a moisture event. We contain affected areas, remove compromised materials, and treat surfaces to address the source, not just the visible growth.
 

@@ -76,7 +76,7 @@ Most standard homeowners policies cover fire as a named peril, including the res
 
 Homeowners have a duty to mitigate further damage, so boarding up broken windows and starting cleanup promptly protects the claim rather than waiting on an adjuster's visit. Keep receipts, photograph everything before cleanup starts, and ask any restoration company for a written scope of work you can hand to your adjuster.
 
-If you just had a fire in Macomb, Sterling Heights, Warren, Clinton Township, or anywhere in Macomb County, the fastest next step is getting a crew on-site to board up the property and start documenting the loss before more damage sets in. [Call Flood and Fire Solutions at (586) 580-0197](tel:+15865800197) to schedule that assessment.
+If you just had a fire in Macomb, Sterling Heights, Warren, Clinton Township, or anywhere in Macomb County, the fastest next step is getting a crew on-site to board up the property and start documenting the loss before more damage sets in. [Call Flood and Fire Solutions at (586) 580-0197](tel:+15865800197) to schedule that assessment, or see their [fire damage restoration in Macomb County](/services/fire-damage-restoration/) page.
 
 ---
 
